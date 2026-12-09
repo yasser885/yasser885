@@ -1,64 +1,26 @@
-# Hi there 👋 I'm Yasser TABYA
+Yasser Tabya
 
-💻 **Full Stack Developer | Cybersecurity Enthusiast**
+Développeur Full Stack · étudiant en MBA à MyDigitalSchool Lyon
 
-🎓 MBA Student in Full Stack Development at MyDigitalSchool Lyon, France.
+🎯 Je recherche une alternance en développement web à Lyon Rythme 2 semaines en entreprise / 1 semaine en école · disponible immédiatement
 
-### 🚀 About Me
+🚀 Projets
+Projet	Description	Technos	Liens
+StayFit	Plateforme de coaching sportif : 6 programmes détaillés séance par séance, filtres, formulaire avec validation	React, Vite, React Router	Site · Code
+Centre de langues	Site d'un centre de formation : formations, inscription avec validation, responsive	HTML, CSS, JavaScript	Site · Code
+Portfolio	Mon site personnel	HTML, CSS, JavaScript	Site · Code
+🛠️ Compétences
+Front-end : HTML, CSS, JavaScript, React, responsive design
+Back-end et bases de données : PHP, SQL, Oracle
+Langages : Java, Python, C
+Outils : Git, GitHub, GitHub Pages, VS Code
+Systèmes et réseaux : Linux (AlmaLinux), VMware, AWS
+En cours d'apprentissage : Next.js, Supabase
+🔐 Cybersécurité
 
-- 🔭 I'm currently working on Full Stack Development projects.
-- 🌱 I'm currently learning React, Next.js, PHP, JavaScript and backend development.
-- 👯 I'm looking to collaborate on Web Development and IT projects.
-- 🤔 I'm looking for a work-study opportunity (Alternance) in Full Stack Development.
-- 💬 Ask me about HTML, CSS, JavaScript, PHP, Python, Java and SQL.
-- 🔐 I also have knowledge of Cybersecurity, Linux, Networking and Suricata IDS.
-- 📫 How to reach me: yassertabya22@gmail.com
+Avant le développement web, j'ai travaillé comme analyste cybersécurité (Comply World, 2026) : déploiement de l'IDS Suricata sous AlmaLinux, surveillance du trafic et analyse des alertes. J'applique ces réflexes dans mon code : validation des entrées, protection contre les injections SQL et les failles XSS.
 
-### 🛠️ Technical Skills
-
-**Frontend Development**
-- HTML5, CSS3, JavaScript
-- Responsive Web Design
-- Next.js
-
-**Backend Development**
-- PHP, Python, Java
-- SQL
-
-**Databases**
-- MySQL, Oracle, Microsoft Access, Supabase
-
-**Tools & Technologies**
-- Git, GitHub, VS Code
-- Linux, AlmaLinux, VMware
-- AWS
-
-**Cybersecurity**
-- Suricata IDS/IPS
-- Network Analysis
-- Network Security
-
-### 📂 My Projects
-
-**1. StayFit – Fitness Coaching Platform**
-- Developed with Next.js and Supabase.
-- Authentication and data management.
-- Responsive interface.
-
-**2. Language Training Center Website**
-- Developed with HTML, CSS and JavaScript.
-- Responsive design.
-- Login and registration forms.
-
-**3. Network Intrusion Detection System**
-- Deployment and configuration of Suricata IDS.
-- Network traffic monitoring.
-- Detection and analysis of suspicious activities.
-
-### 🌐 Connect With Me
-
-- GitHub: https://github.com/yasser885
-- Portfolio: https://yasser885.github.io
-- Email: yassertabya22@gmail.com
-
-⚡ *Always learning, always building, always improving!*
+📫 Me contacter
+✉️ yassertabya22@gmail.com
+🌐 yasser885.github.io
+<!-- - 💼 [LinkedIn](https://www.linkedin.com/in/TON-PROFIL) ← enlève le commentaire et mets ton lien -->
