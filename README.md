@@ -5,7 +5,7 @@
 
 ## Salut, moi c'est Yasser
 
-Je suis en MBA Développeur Full Stack à MyDigitalSchool Lyon, et je cherche une **alternance en développement web** (2 semaines en entreprise, 1 semaine en école) pour l'année prochaine. Je suis dispo tout de suite.
+Je suis en MBA Développeur Full Stack à MyDigitalSchool Lyon, et je cherche un stage ou une **alternance en développement web** (2 semaines en entreprise, 1 semaine en école) pour l'année prochaine. Je suis dispo tout de suite.
 
 J'ai fait une licence en informatique appliquée au Maroc, puis un stage en cybersécurité où j'ai mis en place Suricata (un IDS) sur le réseau d'une entreprise. Depuis, je me concentre sur le dev web, mais la sécu m'a laissé quelques réflexes : je vérifie ce que l'utilisateur envoie et je pense aux injections SQL et au XSS.
 
